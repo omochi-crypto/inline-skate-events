@@ -132,5 +132,33 @@
     },
     "id": "8b50945dfe7b600b",
     "approval_digest": "014c6f5f8b8f536d"
+  },
+  {
+    "title": "豊中ランナーズ スピード講習会（一般参加未確認）",
+    "date_start": "2026-12-06",
+    "date_end": "2026-12-06",
+    "category": "speed",
+    "prefecture": "大阪府",
+    "venue": "淀川河川公園 鳥飼上地区 鳥飼ローラースポーツ広場",
+    "organizer": "豊中ランナーズ（予定の告知元）",
+    "official_url": "https://www.instagram.com/toyonakarunners/",
+    "source_type": "user_flyer",
+    "source_note": "豊中ランナーズのInstagramに掲載された12月練習予定の提供画像。リンク先は投稿元のアカウントです。",
+    "registration_note": "クラブ外からの参加可否と申込方法は未確認です。参加を希望する場合は事前に豊中ランナーズへご確認ください。",
+    "participation_fee": "未確認",
+    "details": [
+      "12月6日（日）午後に開催予定。講習会の開始・終了時刻は未確認です。",
+      "月間予定には雨天中止・予定変更の可能性が記載されています。"
+    ],
+    "status": "approved",
+    "chat_approval": {
+      "decision": "approved",
+      "date": "2026-11-30",
+      "message": "掲載して",
+      "reviewed_item": "2026-12-06午後 豊中ランナーズ スピード講習会／鳥飼ローラースポーツ広場／一般参加・時刻・申込・費用は未確認と明記"
+    },
+    "attachment_sha256": "84c2afe98d407ea4a912eb0d8eaf0dd09a7c1dfcde00472adad86cc29facec7e",
+    "id": "7e64a925977523f1",
+    "approval_digest": "93c4b19389fb074d"
   }
 ]
